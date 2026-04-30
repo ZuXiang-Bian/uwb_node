@@ -1,5 +1,7 @@
 workspace/BSP/
 workspace/build_log/
+workspace/memory_log/
+
 docs/
 # 忽略 Keil 工程相关文件
 *.uvoptx
