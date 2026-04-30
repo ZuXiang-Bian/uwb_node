@@ -1,0 +1,31 @@
+workspace/BSP/
+workspace/build_log/
+docs/
+# 忽略 Keil 工程相关文件
+*.uvoptx
+*.uvguix.*
+*.uvprojx
+*.scvd
+*.map
+*.lst
+*.o
+*.d
+*.axf
+*.hex
+*.elf
+*.bin
+
+# 忽略 JLink 相关文件
+JLinkLog.txt
+JLinkSettings.ini
+
+# 忽略编译输出文件夹
+workspace/BSP/Listings/
+workspace/BSP/Objects/
+workspace/build_log/
+
+# 忽略其他临时文件
+*.bak
+*.orig
+.DS_Store
+Thumbs.db
