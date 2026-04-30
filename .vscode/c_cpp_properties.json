@@ -1,0 +1,39 @@
+{
+    "configurations": [
+        {
+            "name": "embedded",
+            "includePath": [ //基于Keil
+                "${workspaceFolder}/**",
+                // CMSIS
+                "D:\\Packs\\ARM\\CMSIS\\5.8.0\\CMSIS\\Core\\Include\\**",
+                // 标准库基础
+                "D:\\Packs\\Keil\\STM32F1xx_DFP\\2.3.0\\Device\\Include\\**",
+                // 规格启动文件
+                "D:\\Packs\\Keil\\STM32F1xx_DFP\\2.3.0\\Device\\Source\\ARM\\**"
+            ],
+            // "includePath": [
+            //     "${workspaceFolder}/**",
+            //     "D:\\Library\\STM32CubeF1\\Drivers\\CMSIS\\Core\\Include\\**",
+            //     // CMSIS
+            //     "D:\\Library\\STM32CubeF1\\Drivers\\CMSIS\\Device\\ST\\STM32F1xx\\Include\\**",
+            //     // HAL库启动文件
+            //     "D:\\Library\\STM32CubeF1\\Drivers\\CMSIS\\Device\\ST\\STM32F1xx\\Source\\Templates\\arm\\**",
+            //     // HAL库头文件 
+            //     "D:\\Library\\STM32CubeF1\\Drivers\\STM32F1xx_HAL_Driver\\Inc\\**"
+            // ],
+            "defines": [
+                // stmf10x.h里的定义
+                "STM32F10X_MD",
+                "USE_STDPERIPH_DRIVER"
+            ],
+            // "defines": [
+            //     // stm32f1xx_hal_conf.h里的定义
+            //     "STM32F103xB",
+            //     "USE_HAL_DRIVER"
+            // ],
+            "compilerPath": null,
+            "cStandard": "c99"
+        }
+    ],
+    "version": 4
+}
